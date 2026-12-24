@@ -1,0 +1,15 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "colors": {
+    "primary": "#7D25DA",
+    "light": "#7D25DA",
+    "dark": "#7D25DA"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "name": "Intelligence",
+  "favicon": "/favicon.png",
+  "navigation": {}
+}
