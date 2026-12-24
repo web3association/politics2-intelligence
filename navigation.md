@@ -15,16 +15,19 @@
 
 * [Why power has depended on people](content/intelligence-and-political-power/why-power-has-depended-on-people.md)
 * [When power needs fewer people](content/intelligence-and-political-power/when-power-needs-fewer-people.md)
+* [When enforcement needs fewer people](content/intelligence-and-political-power/when-enforcement-needs-fewer-people.md)
 * [Intellectual labour and the power of expertise](content/intelligence-and-political-power/intellectual-labour-and-the-power-of-expertise.md)
 * [Physical labour and collective bargaining](content/intelligence-and-political-power/physical-labour-and-collective-bargaining.md)
 * [Creative labour and the public imagination](content/intelligence-and-political-power/creative-labour-and-the-public-imagination.md)
 * [Social labour and political organisation](content/intelligence-and-political-power/social-labour-and-political-organisation.md)
 * [Economic dependence and political voice](content/intelligence-and-political-power/economic-dependence-and-political-voice.md)
+* [What could replace the leverage of work?](content/intelligence-and-political-power/what-could-replace-the-leverage-of-work.md)
 
 ## Concentration of power
 
 * [Power in AI companies](content/concentration-of-power/power-in-ai-companies.md)
 * [Power in states](content/concentration-of-power/power-in-states.md)
+* [How a small group could seize power](content/concentration-of-power/how-a-small-group-could-seize-power.md)
 * [Why power might become harder to challenge](content/concentration-of-power/why-power-might-become-harder-to-challenge.md)
 * [Who can replace an entrenched provider?](content/concentration-of-power/who-can-replace-an-entrenched-provider.md)
 * [Keeping power distributed](content/concentration-of-power/keeping-power-distributed.md)

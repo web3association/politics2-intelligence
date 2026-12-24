@@ -16,6 +16,12 @@ Compare the time taken to expand a rule with the time required to correct it acr
 
 A public operator can make expensive expertise available to every district. Give one district grounds to dispute its assessment. Can it obtain the inputs, commission another view and keep providing services during the challenge? The answer distinguishes shared provision from exclusive authority.
 
+## What has been observed?
+
+[Martin Beraja and colleagues](https://www.nber.org/papers/w29466) studied purchases of facial recognition by Chinese public security agencies. Local unrest was followed by larger purchases in the next quarter. Where agencies had already bought more, weather that usually encourages protest led to less of it. The firms that won contracts also went on to develop more products, so control and innovation reinforced each other.
+
+The study covers one country and one technology. It measures what agencies bought, so it cannot show how each system was used or that the same would happen where courts and a free press can object. It does count against the hope that new technology always favours the public over the state.
+
 ## Who can replace the administration?
 
 Suppose the governing party loses an election. The count stands, but the public operator still gives its former ministers access to residents' questions and rejects new spending instructions. Test who can end that access, [recognise a successor](../the-state-and-public-institutions/when-governments-depend-less-on-taxpayers.md#the-first-payment-after-a-change-of-government) and require the first disputed change to take effect.

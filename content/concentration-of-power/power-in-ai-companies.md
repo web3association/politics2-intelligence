@@ -4,7 +4,7 @@ description: "When a supplier's decisions about prices, access and updates could
 
 # Power in AI companies
 
-A company supplying every council with assessments can influence policy through ordinary product choices. Adding support for one priority and dropping another changes what officials can offer without arranging separate work. The supplier need never issue an instruction to a minister.
+A company supplying every council with assessments can influence policy through ordinary product choices. Adding support for one priority and dropping another changes what officials can offer without arranging separate work. The supplier need never issue an instruction to a minister. A deliberate attempt to [take power](how-a-small-group-could-seize-power.md) is a different danger.
 
 ## When does influence become control?
 

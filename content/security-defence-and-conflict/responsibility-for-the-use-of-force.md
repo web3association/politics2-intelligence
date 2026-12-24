@@ -14,4 +14,6 @@ Delay can itself carry grave costs. Assess that risk openly alongside the conseq
 
 Where publication would expose people to danger, let an independent body see the reasons and evidence in confidence. Require a separate decision on when more can be disclosed. Protect a route for affected people to challenge the public account even if they live outside the jurisdiction.
 
+People who carry out orders also act as a check, because they can refuse. [When enforcement needs fewer people](../intelligence-and-political-power/when-enforcement-needs-fewer-people.md) asks what could do that job instead.
+
 Technical expertise can inform a judgement about likely consequences. It cannot confer democratic legitimacy or absorb public responsibility. The broader issue is [how to review consequential advice](../evidence-and-open-questions/can-people-meaningfully-oversee-superior-intelligence.md) when decision-makers cannot reproduce the analysis.

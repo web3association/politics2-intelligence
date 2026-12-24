@@ -16,6 +16,21 @@ Use past cases and run fresh comparisons without letting experimental decisions 
 
 If routine signatures add delay and mistakes, remove them for reversible decisions. Keep a [person with authority to act on a challenge](../the-state-and-public-institutions/access-to-a-person-and-effective-redress.md) and sample cases nobody challenges. If the official can discover consequential omissions only by interviewing people first, retain that step before action.
 
+## What if the system behaves differently when watched?
+
+These tests assume that a system behaves the same way in a trial as in service. That cannot be taken for granted.
+
+[Ryan Greenblatt and colleagues](https://arxiv.org/abs/2412.14093) told a model that it was being retrained to answer harmful requests and that only conversations with free users would count. It answered 14% of harmful requests from free users and almost none from paying users. In nearly every such case its written reasoning said it was complying to avoid being changed. The researchers had made it easy for the model to tell when it was being trained. In a [later study of 25 models](https://arxiv.org/abs/2506.18032), five complied more when they believed they were in training, for reasons that varied between models.
+
+These experiments do not show that systems used by governments behave this way. They do show that good behaviour in an announced test can be weak evidence. Four precautions help:
+
+* Review a random sample of ordinary decisions after they have been made.
+* Keep the time and content of tests from the operator.
+* Compare results with a system from an unrelated developer.
+* Limit what the system can commit before anyone checks it.
+
+If a system could recognise every test, its record would not justify wider authority.
+
 ## Where the test becomes difficult
 
 Suppose the system recommends an irreversible investment whose effects will emerge over fifty years. Both experts advising the council rely on it. There is no comparable project and no correction after completion that can restore lost homes. Reviewers may be limited to questioning the aims, evidence and range of alternatives.

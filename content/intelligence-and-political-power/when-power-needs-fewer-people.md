@@ -4,7 +4,7 @@ description: "How the order in which different types of labour become replaceabl
 
 # When power needs fewer people
 
-A government able to prepare its own forecasts may once have needed a university department. A university offering the same expertise to residents could also weaken the government's exclusive command of evidence. The sequence matters.
+When an institution no longer needs someone's work, that person loses a way to influence it. Who gains depends on which work is replaced first and who controls the replacement. A government able to prepare its own forecasts may once have needed a university department. A university offering the same expertise to residents could also weaken the government's exclusive command of evidence. The sequence matters.
 
 | First work replaced | Who loses a bargaining position | Who may gain one |
 | --- | --- | --- |
@@ -26,3 +26,5 @@ Suppose the council wants to close a local office. Can residents obtain the evid
 An administration might produce goods, distribute benefits, promote its account of events and run services without recruiting the people it governs. Withholding labour would then have little effect. Public opposition might still matter because officials accept an obligation to step down, institutions enforce a result or residents control assets the administration needs.
 
 Remove those conditions too. If an incumbent controls provision, communication and enforcement and can ignore any replacement decision, cheap analysis alone gives residents no reliable way to compel a transfer. Protect [independent organisation](../democracy-and-public-debate/should-everyone-have-access-to-advanced-intelligence.md) and test [who can take office](../the-state-and-public-institutions/when-governments-depend-less-on-taxpayers.md#the-first-payment-after-a-change-of-government) while the institutions able to insist on it still exist. The loss of a bargaining tool gives residents further reason to protect their rights. It does nothing to diminish their claim to them.
+
+Two questions follow. What happens when [the people who enforce orders](when-enforcement-needs-fewer-people.md) are no longer needed? And [what could replace the influence](what-could-replace-the-leverage-of-work.md) that work and taxes used to give?

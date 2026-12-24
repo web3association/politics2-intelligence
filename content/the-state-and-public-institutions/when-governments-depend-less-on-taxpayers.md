@@ -8,11 +8,9 @@ Suppose falling wages leave a public budget £15 million short every year and re
 
 ## Who still pays if collection is automatic?
 
-Compare the same £15 million with a charge for holding money. An illustrative 1% on £1.5 billion of average balances raises £15 million before costs. Residents and organisations still pay even if software collects every penny without sending a bill. If discounts cut the amount collected to £12 million and administration costs £1 million, the government has £11 million. Its agent has no authority to collect another £4 million simply because it predicts a shortfall.
+Compare the same £15 million with a [charge for holding money](https://tax.economy2.org/non-distortionary-taxes/holding-charges-on-money), a small regular fee on balances that can encourage people to spend or invest them. An illustrative 1% on £1.5 billion of average balances raises £15 million before costs. Residents and organisations still pay even if software collects every penny without sending a bill. If discounts cut the amount collected to £12 million and administration costs £1 million, the government has £11 million. Its agent has no authority to collect another £4 million simply because it predicts a shortfall.
 
 Give people separate ways to challenge a charge on their own balance, change the rule for everyone and contest the spending plan. Publish the totals and the effects of discounts without publishing individual histories. Review who can secure a lasting advantage from exemptions even when the government has enough money.
-
-National receipts should meet essential public service costs first. A Web3 network should fund its operation, maintenance and improvements to the network and its ecosystem before wider public goods. Its treasury belongs in a separate account. A minister cannot count a network's income as money available to spend on national services without an agreement to that effect.
 
 ## A disputed historical analogy
 
@@ -31,6 +29,12 @@ Keep public income fixed and change who directs it.
 Suppose the administration that spends the proceeds also appoints the managers. Residents want to keep a local office open. Can they discover the cost, propose an alternative budget and oblige the administration to decide? Now let residents replace the managers and require a public vote on spending the returns. With those rights the fund may strengthen their bargaining position.
 
 Compare the share of revenue outside annual approval, decisions changed after challenges and what happens when voters replace the administration. Track which receipts remain reliable separately. Lower taxes alone tell us little about the influence residents retain.
+
+## What does Norway's fund show?
+
+Norway puts the state's income from petroleum into a fund. The fund's capital can be used only for [transfers to the national budget approved by parliament](https://www.regjeringen.no/en/topics/the-economy/norwegian-economy/the-norwegian-fiscal-policy-framework/id418083/). Parliament sets the [legal framework](https://www.nbim.no/en/about-us/governance-model/), the finance ministry issues the guidelines and the central bank manages the investments.
+
+The example shows that public approval of independent income can be written into law and followed. It cannot show that such a rule would keep an unwilling government accountable. Norway was an established democracy before it found oil, and its residents still pay taxes and work in its public services.
 
 ## What if nobody has to pay tax?
 

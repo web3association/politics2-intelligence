@@ -16,7 +16,7 @@ Publish who represents the public interest in setting criteria and who handles i
 
 ## Does a faster office help residents?
 
-In [19 timed experiments at the UK Home Office](https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report), staff using an assistant saved time in 18, with an average reported saving across tasks of 28%. Section 3.2.6 also reports higher average scores for quality and completion. The tasks lasted at most 20 minutes. They tell us little about how long a resident waits for a visit, a correction or a payment.
+In [19 timed experiments at the UK Home Office](https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report), staff using an assistant saved time in 18, with an average reported saving across tasks of 28%. The experiments compared 22 people using the assistant with 22 who did not. Section 3.2.6 also reports higher average scores for quality and completion. The tasks lasted at most 20 minutes. They tell us little about how long a resident waits for a visit, a correction or a payment.
 
 Suppose 100 assessments take an hour each. A simpler form saves ten minutes per case. An assistant saves twenty minutes per case against the original form, but an official spends another half hour on each disputed report. With 20 disputes the assisted service uses 4,600 minutes against 5,000 for the simpler form. With 40 it uses 5,200. At equal quality, the simpler change saves more staff time from the 34th dispute onwards.
 
