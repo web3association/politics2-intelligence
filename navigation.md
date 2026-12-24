@@ -11,15 +11,6 @@
 * [A simple worked example](content/introduction/a-simple-worked-example.md)
 * [Common questions](content/introduction/common-questions.md)
 
-## P = NP and political power
-
-* [How would a fundamental mathematical breakthrough change political power?](content/p-versus-np/how-would-a-mathematical-breakthrough-change-political-power.md)
-* [What happens when digital identity and authority can no longer be established reliably?](content/p-versus-np/what-happens-to-digital-identity-and-authority.md)
-* [Who controls the institutions that restore digital trust?](content/p-versus-np/who-controls-the-institutions-that-restore-digital-trust.md)
-* [Can people retain control over autonomous superintelligence?](content/p-versus-np/can-people-retain-control-over-autonomous-superintelligence.md)
-* [Would smaller nations become more independent or more dependent?](content/p-versus-np/would-smaller-nations-become-more-independent.md)
-* [How could political freedom survive a fundamental change in digital security?](content/p-versus-np/how-could-political-freedom-survive-a-change-in-digital-security.md)
-
 ## Intelligence and political power
 
 * [Why power has depended on people](content/intelligence-and-political-power/why-power-has-depended-on-people.md)
@@ -126,9 +117,18 @@
 * [Signs to watch in political life](content/the-political-transition/signs-to-watch-in-political-life.md)
 * [Protecting political freedom through the transition](content/the-political-transition/protecting-political-freedom-through-the-transition.md)
 
+## P = NP and political power
+
+* [What would P = NP mean for political power?](content/p-versus-np/how-would-a-mathematical-breakthrough-change-political-power.md)
+* [When digital identity can no longer be trusted](content/p-versus-np/what-happens-to-digital-identity-and-authority.md)
+* [Who restores digital trust?](content/p-versus-np/who-controls-the-institutions-that-restore-digital-trust.md)
+* [Can people retain control over autonomous superintelligence?](content/p-versus-np/can-people-retain-control-over-autonomous-superintelligence.md)
+* [Would smaller nations become more independent?](content/p-versus-np/would-smaller-nations-become-more-independent.md)
+* [Could political freedom survive a loss of digital security?](content/p-versus-np/how-could-political-freedom-survive-a-change-in-digital-security.md)
+
 ## Worked examples and future scenarios
 
-* [Applying the shared economic assumptions](content/worked-examples-and-future-scenarios/applying-the-shared-economic-assumptions.md)
+* [Comparing four providers across eight scenarios](content/worked-examples-and-future-scenarios/applying-the-shared-economic-assumptions.md)
 * [Who controls the small nation's service?](content/worked-examples-and-future-scenarios/who-controls-the-small-nations-service.md)
 * [What happens when the shared provider withdraws?](content/worked-examples-and-future-scenarios/what-happens-when-the-shared-provider-withdraws.md)
 * [A community decides how to teach its children](content/worked-examples-and-future-scenarios/a-community-decides-how-to-teach-its-children.md)

@@ -2,7 +2,7 @@
 description: "Why P = NP could change how governments, residents and firms exercise power and who can still challenge them."
 ---
 
-# How would a fundamental mathematical breakthrough change political power?
+# What would P = NP mean for political power?
 
 Residents ask an elected council to keep a rural bus running after the last shift. A group of volunteers now has enough computing power to produce a timetable that meets every limit on cost, driving time and vehicle availability. The council can still refuse to consider it. The contractor might be the only body authorised to change a route.
 

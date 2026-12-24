@@ -2,7 +2,7 @@
 description: "Compare public, commercial and community control of recovery when deciding which claims survive can also decide who governs."
 ---
 
-# Who controls the institutions that restore digital trust?
+# Who restores digital trust?
 
 A country commissions a company to restore payments. The company recognises bank customers, validates the credentials officials use, supplies the software to run the service and decides which competing providers may reconnect. The government retains the legal power to dismiss it. The company must first recognise the dismissal.
 

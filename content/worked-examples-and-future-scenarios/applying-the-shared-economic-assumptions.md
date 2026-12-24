@@ -2,7 +2,7 @@
 description: "Compare who can change a public decision as production, ownership, planning costs and confidence in digital records change."
 ---
 
-# Applying the shared economic assumptions
+# Comparing four providers across eight scenarios
 
 Take 100 households and the same standard for a completed adaptation. In the first two cases below, only the building work changes. In gradual adoption, assistants help with estimates and layouts while people do the fitting. In constrained abundance, plans are almost free but installers are scarce. The last two cases assume machines do most of the work and vary who receives the returns: five households or all 100. Compare four providers within each row. Assume the public authority can spend £30,000 this month and the resident can ask for an independent review.
 

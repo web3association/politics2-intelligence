@@ -2,7 +2,7 @@
 description: "Compare four political futures by who can organise, obtain essentials, challenge decisions and replace the people in power."
 ---
 
-# How could political freedom survive a fundamental change in digital security?
+# Could political freedom survive a loss of digital security?
 
 Can a person who opposes the government still obtain food, organise a campaign, vote privately and help replace the authority that recognises voters? These are separate tests. A household might be materially secure and still have no effective way to challenge its provider.
 

@@ -2,7 +2,7 @@
 description: "How cheap expertise and dependence on foreign systems could pull a small nation in different directions."
 ---
 
-# Would smaller nations become more independent or more dependent?
+# Would smaller nations become more independent?
 
 A small nation can now prepare competing tax plans, translate draft laws into all its languages and design a reliable electricity service using a team it can afford. A foreign supplier still decides whether its public officials can log in, issue instructions and pay for imported equipment. Which decisions has the nation gained the freedom to make?
 
@@ -24,10 +24,10 @@ Have a village file an objection in its language to a decision the largest partn
 
 ## Which powers could be shared?
 
-* **Expertise and language.** Pool computing facilities and specialist knowledge. Let communities check translations and bring their own priorities and cultural assumptions to the decision.
-* **Trade and finance.** Agree how each country will recognise a disputed payment, a correction and an outstanding debt. Test an actual shipment with a supplier outside the partnership.
-* **Nationality and residence.** Preserve a means of establishing existing status for people abroad, including displaced people with little surviving evidence. A dispute over a document gives no reason by itself to change membership.
-* **Emergency communications.** Give public authorities a means to confirm an urgent instruction and correct a disputed message before either side acts. Check that a second route can operate independently during a political dispute.
+* **Expertise and language:** Pool computing facilities and specialist knowledge. Let communities check translations and bring their own priorities and cultural assumptions to the decision.
+* **Trade and finance:** Agree how each country will recognise a disputed payment, a correction and an outstanding debt. Test an actual shipment with a supplier outside the partnership.
+* **Nationality and residence:** Preserve a means of establishing existing status for people abroad, including displaced people with little surviving evidence. A dispute over a document gives no reason by itself to change membership.
+* **Emergency communications:** Give public authorities a means to confirm an urgent instruction and correct a disputed message before either side acts. Check that a second route can operate independently during a political dispute.
 
 Compare a foreign contractor, a regional partnership and independent domestic provision. The contractor may restore a vital service fastest. A fixed term, portable records, trained local staff and a recognition agreement with another partner can make switching credible. An expensive domestic monopoly with no independent appeal could leave residents less free.
 

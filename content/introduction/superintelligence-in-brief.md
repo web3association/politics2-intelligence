@@ -14,9 +14,9 @@ Suppose an independent engineer confirms that the council's preferred route to t
 
 ## Three different claims
 
-* **Demonstrated.** A result has been achieved under stated conditions. Check the supervision, errors and cost of a usable answer.
-* **Plausible.** A further improvement might support an unfamiliar task or reduce the need for supervision. The proposed use still needs testing.
-* **Superior judgement across unfamiliar fields.** Some [scenarios](../foreword-and-disclaimers.md) assume this further ability. To establish it, test decisions against leading specialists on new problems. Where reviewers cannot reproduce the reasoning, ask what independent evidence would warrant relying on the result.
+* **Demonstrated:** A result has been achieved under stated conditions. Check the supervision, errors and cost of a usable answer.
+* **Plausible:** A further improvement might support an unfamiliar task or reduce the need for supervision. The proposed use still needs testing.
+* **Superior judgement across unfamiliar fields:** Some [scenarios](../foreword-and-disclaimers.md) assume this further ability. To establish it, test decisions against leading specialists on new problems. Where reviewers cannot reproduce the reasoning, ask what independent evidence would warrant relying on the result.
 
 Capabilities differ across intellectual, physical, creative and social labour. Progress in one need not bring progress in the others. A service could have superior analysis, a shortage of installers and residents who insist on speaking to a person.
 

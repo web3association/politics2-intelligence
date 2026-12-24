@@ -2,7 +2,7 @@
 description: "Which rights should survive a failed credential and how to preserve personal control if there is no adequate digital replacement."
 ---
 
-# What happens when digital identity and authority can no longer be established reliably?
+# When digital identity can no longer be trusted
 
 A resident abroad needs to renew a passport, receive a pension and withdraw an agent's permission to handle a sale. Her usual credential has been suspended. The pension office recognises her, the registry will accept only the credential and the consulate has a three-month queue.
 

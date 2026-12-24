@@ -8,10 +8,10 @@ An assistant can ask to continue operating. That statement might reflect its ins
 
 ## Four questions
 
-* **Capability.** Can the system reason, make plans and pursue objectives?
-* **Consciousness.** Is there anything it experiences, including states that might feel good or bad?
-* **Moral standing.** Which properties would give people reasons to consider its interests for its own sake?
-* **Legal recognition.** What status, if any, should institutions grant, for what purpose and with which responsibilities? Would recognition improve a claimant's remedy or shield the body that commissioned the system? Preserve [a reachable person or institution](../control-of-advanced-intelligence/accountability-for-agents.md) with authority and funds to put mistakes right.
+* **Capability:** Can the system reason, make plans and pursue objectives?
+* **Consciousness:** Is there anything it experiences, including states that might feel good or bad?
+* **Moral standing:** Which properties would give people reasons to consider its interests for its own sake?
+* **Legal recognition:** What status, if any, should institutions grant, for what purpose and with which responsibilities? Would recognition improve a claimant's remedy or shield the body that commissioned the system? Preserve [a reachable person or institution](../control-of-advanced-intelligence/accountability-for-agents.md) with authority and funds to put mistakes right.
 
 [Butlin and colleagues' 2023 review](https://arxiv.org/abs/2308.08708) develops indicators drawn from several scientific theories. Disagreement about the theories limits what can be inferred. A system skilled at describing distress could lack experience. An unfamiliar form of experience might also be easy to overlook.
 
