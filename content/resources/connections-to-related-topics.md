@@ -17,6 +17,7 @@ The authority to use intelligence depends on who sets the terms of a public deci
 
 ## Web3 Treasuries
 
+* [Treasuries](https://docs.web3treasuries.org) asks what a network should fund first: its operation, maintenance and improvements to the network and its ecosystem, before wider public goods. A network's income belongs in a separate account from [national revenue](../the-state-and-public-institutions/when-governments-depend-less-on-taxpayers.md), and a minister cannot count on it without an agreement.
 * [Governance](https://governance.web3treasuries.org/approaches/voting-power-approaches) asks when a large contributor should have more influence over spending. Compare choosing a supplier with appointing the reviewer of that contributor's own disputed claim. The same conflict arises when a [recovery office](../p-versus-np/who-controls-the-institutions-that-restore-digital-trust.md) controls a vote about its future.
 
 ## Each case stands on its own

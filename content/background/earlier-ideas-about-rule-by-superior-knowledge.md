@@ -14,6 +14,16 @@ In [Plato's Republic](https://plato.stanford.edu/entries/plato-ethics-politics/)
 
 [Taylor's 1911 account of scientific management](https://www.loc.gov/item/11010339) concerned organising work. Extending that reasoning to public administration raises a further question about who chooses the measure of success and who may dispute it.
 
+## The modern debate
+
+Philosophers now call rule by the knowledgeable "epistocracy".
+
+[Jason Brennan](https://press.princeton.edu/books/paperback/9780691178493/against-democracy) argues that democracy should be judged by its results. Citizens have a right to competent government, so a system that gave more power to the knowledgeable would be worth trying if it produced better decisions.
+
+[David Estlund](https://muse.jhu.edu/book/30027) accepts that some people know better and that good decisions matter. He denies that knowing better is enough to give someone authority over others. Expertise can justify power only on terms that every reasonable point of view could accept, and people reasonably disagree about who the experts are.
+
+Superintelligence sharpens both sides. It strengthens Brennan's case if its advantage can be shown. It leaves Estlund's question open, because people must still agree on who confirms that advantage and on what counts as a good result.
+
 ## The recurring objection
 
 Suppose the ruler genuinely knows what is good for everyone. A right of appeal could still help people distinguish that ruler from a persuasive claimant who lacks such knowledge. If the claimant alone decides which objections count, the public has lost one way to make that distinction.

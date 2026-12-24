@@ -16,6 +16,36 @@ A comparison of governance at several scales. It offers a starting point for exa
 
 Surveys evidence and uncertainty surrounding advanced AI. Estimates of risk inform public choices while leaving the legitimacy of proposed responses open.
 
+## What gives people influence over those in power?
+
+**[Why Did the West Extend the Franchise?](https://ideas.repec.org/a/oup/qjecon/v115y2000i4p1167-1199..html) (2000), Daron Acemoglu and James Robinson**
+
+Argues that elites extended the vote to prevent unrest and that the vote made later redistribution credible. Compare it with explanations based on party competition or changing beliefs.
+
+**[The Political Foundations of Democracy and the Rule of the Law](https://ideas.repec.org/a/cup/apsrev/v91y1997i02p245-263_20.html) (1997), Barry Weingast**
+
+Explains respect for rights as a problem of coordination among citizens. It is a theoretical model, so it shows how limits on power could hold rather than how often they do.
+
+**[Technology and the Era of the Mass Army](https://ideas.repec.org/a/cup/jechis/v74y2014i02p449-481_00.html) (2014), Massimiliano Onorato, Kenneth Scheve and David Stasavage**
+
+Traces how railways and later precision weapons changed the size of armies in thirteen great powers. It covers the need for soldiers and leaves the political effects open.
+
+**[Why Civil Resistance Works](https://www.belfercenter.org/publication/why-civil-resistance-works-strategic-logic-nonviolent-conflict) (2008), Maria Stephan and Erica Chenoweth**
+
+Compares violent and nonviolent campaigns from 1900 to 2006, including the role of defections. The authors note that their method cannot establish cause.
+
+**[AI-tocracy](https://www.nber.org/papers/w29466) (2021 working paper, published 2023), Martin Beraja, Andrew Kao, David Yang and Noam Yuchtman**
+
+Links local unrest in China to purchases of facial recognition and to later unrest. The findings concern one country and one technology.
+
+**[Gradual Disempowerment](https://arxiv.org/abs/2501.16946) (2025), Jan Kulveit and colleagues**
+
+Argues that economies, cultures and states could stop serving people as they come to need them less. The argument is conceptual and the authors do not offer a complete solution.
+
+**[AI-Enabled Coups](https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power) (2025), Tom Davidson, Lukas Finnveden and Rose Hadshar**
+
+Sets out how a small group could take power with advanced systems and what developers and governments could do. It analyses a possible risk rather than observed cases.
+
 ## Who can control a shared service?
 
 **[Cloud services market investigation](https://www.gov.uk/cma-cases/cloud-services-market-investigation) (2025), UK Competition and Markets Authority**
@@ -82,6 +112,20 @@ The effects of switching a ranking system on and off differed. Compare the initi
 
 Examines how newspaper markets relate to coverage of political districts, voter information and representation.
 
+## Should those who know best decide?
+
+**[Democratic Authority](https://muse.jhu.edu/book/30027) (2008), David Estlund**
+
+Accepts that some people judge better and denies that this alone gives them authority. A starting point for asking what superior reasoning could justify.
+
+**[Against Democracy](https://press.princeton.edu/books/paperback/9780691178493/against-democracy) (2016), Jason Brennan**
+
+The strongest recent case for giving more power to the knowledgeable. Test its standard, better results, against the difficulty of agreeing which results are better.
+
+**[The Vulnerable World Hypothesis](https://doi.org/10.1111/1758-5899.12718) (2019), Nick Bostrom**
+
+Asks what would follow if a discovery let a few people cause mass destruction. Its conclusions about surveillance and global governance are conditional on such a discovery.
+
 ## Which interests deserve protection?
 
 **[Report on encryption, anonymity and freedom of expression](https://docs.un.org/en/A/HRC/29/32) (2015), David Kaye**
@@ -101,6 +145,10 @@ Develops indicators from competing theories of consciousness. The paper helps se
 **[When combinations of humans and AI are useful](https://www.nature.com/articles/s41562-024-02024-1) (2024), Michelle Vaccaro, Abdullah Almaatouq and Thomas Malone**
 
 Compares combined performance with people or machines working alone. Whether review improves accuracy is a separate question from whether someone can demand reasons and an effective remedy.
+
+**[Alignment Faking in Large Language Models](https://arxiv.org/abs/2412.14093) (2024), Ryan Greenblatt and colleagues**
+
+Shows a model behaving differently when it believed its answers would be used to retrain it. Read it with the [study of 25 models](https://arxiv.org/abs/2506.18032), which found such a difference in five.
 
 **[The Magenta Book, Annex A](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html), HM Treasury**
 

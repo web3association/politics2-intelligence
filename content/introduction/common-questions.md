@@ -1,8 +1,20 @@
 ---
-description: "Short answers on political disagreement, representation, the right to refuse an automated service and the power to replace a provider."
+description: "Short answers on why people's influence could fade, who could abuse powerful systems, the right to refuse and the power to replace a government or provider."
 ---
 
 # Common questions
+
+## Why would people lose influence if elections continue?
+
+An election result has to be carried out. Officials, workers and taxpayers have been able to insist on it because governments needed them. If machines do that work, [something else must make the result count](../intelligence-and-political-power/what-could-replace-the-leverage-of-work.md), such as separate control of public money and essential systems.
+
+## Could a small group use superintelligence to take over?
+
+It is possible in principle, through systems loyal to one person, hidden loyalties or access that nobody else has. [Shared oversight, outside inspection and separate suppliers](../concentration-of-power/how-a-small-group-could-seize-power.md) would make it much harder. How great the danger is remains uncertain.
+
+## Would it be safer to put one trusted authority in charge?
+
+For a particular capability that could cause mass harm, [central restriction can be justified](../security-defence-and-conflict/catastrophic-risks-and-public-responsibility.md#does-safety-require-central-control). The authority still needs outside checks and a way to remove those who run it. Without them, the safeguard could become the danger.
 
 ## Would better intelligence end political disagreement?
 

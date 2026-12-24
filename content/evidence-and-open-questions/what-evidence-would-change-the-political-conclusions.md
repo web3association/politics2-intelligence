@@ -4,11 +4,16 @@ description: "Which findings on public influence, provider dependence, accountab
 
 # What evidence would change the political conclusions?
 
+The conclusions should change if a safeguard fails in practice or a simpler arrangement protects people just as well. The table below gives a test for each main claim.
+
 Record the starting distribution of power, the expected change and the result that would alter the proposal. Compare places with similar authority and resources. Include people who gave up exercising an option, especially when formal records count only completed applications.
 
 | Proposition | Practical test and rival explanation | Reason to revise |
 | --- | --- | --- |
 | Elections transfer power | Trace a change of office through the [first contested payment](../the-state-and-public-institutions/when-governments-depend-less-on-taxpayers.md#the-first-payment-after-a-change-of-government), accounting for inherited contracts | If a former minister can still block a lawful payment, change who recognises instructions and who can compel compliance |
+| People who enforce orders protect others | Issue an unlawful instruction in an authorised exercise and [see who or what stops it](../intelligence-and-political-power/when-enforcement-needs-fewer-people.md) | Rely more on separate approval if people routinely approve whatever they are shown |
+| Independent checks can replace the leverage of work | Follow governments that need little labour or tax through [a lost election](../intelligence-and-political-power/what-could-replace-the-leverage-of-work.md) | Fewer protections are needed if they keep handing over power. Strengthen independence if one body after another gives way. |
+| Dangerous capabilities can be restricted without watching everyone | Compare misuse prevented by [licensing and control of materials](../security-defence-and-conflict/catastrophic-risks-and-public-responsibility.md#which-restrictions-should-come-first) with what wider monitoring would add | Consider broader measures only if independent reviewers show that narrower ones fail |
 | Translation enables self-government | Follow a motion written in a minority language through costing, amendment and a binding decision | Pay for independent drafting and review if only official proposals can reach the vote in time |
 | Publicly funded advice protects dissent | Ask opponents to challenge the funder privately and obtain an alternative assessment | Change the funding or provider if named enquiries reach the institution under challenge |
 | People can refuse a system | Trace the routes to a payment and a secret ballot without the service, including people deterred from trying | Replace a nominal alternative when it relies on the refused system or misses the deadline |

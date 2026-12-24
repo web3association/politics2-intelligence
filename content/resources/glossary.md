@@ -17,8 +17,10 @@ The same organisation can have the ability to perform a task, the practical powe
 | Decentralisation | Distributing responsibilities or decision powers among several centres. |
 | Delegation | Giving another party power to act within defined limits. |
 | Discretion | Room to choose between permissible actions in an individual case. |
+| Epistocracy | Rule by those with the most knowledge. See [the modern debate](../background/earlier-ideas-about-rule-by-superior-knowledge.md#the-modern-debate). |
 | Independence | Ability to choose and carry out a different course at a tolerable cost. |
 | Legitimacy | Justification for exercising authority over those affected. |
+| Leverage | Influence that comes from being able to withhold something another party needs. |
 | Mandate | The purpose, scope, limits and review conditions of an authorised role. |
 | Moral standing | A claim to have one's interests considered for their own sake. |
 | Operator | The party running a service in practice. |
