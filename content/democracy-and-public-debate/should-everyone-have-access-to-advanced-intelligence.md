@@ -34,4 +34,4 @@ Let independent trustees award contracts under published criteria. Give dissente
 
 Give residents the council's analytical tools for the [evening bus decision](../intelligence-judgement-and-authority/what-policy-models-can-tell-us.md). First let them see only the published summary. Then share the timetable and aggregated shift data. Can they find a departure that serves late shifts at lower cost? If both sides miss the same connection, bring in an independent method and ask passengers what the records omit.
 
-Now give residents a right to put that proposal on the agenda. Track whether it was found, heard, funded and delivered. Losing a fair vote differs from being unable to raise the option. As in [a buyer's search for a better offer](https://intelligence.economy2.org/organisations-and-markets/unequal-access-to-intelligence), both sides may save time while one still decides what the other can see.
+Now give residents a right to put that proposal on the agenda. Track whether it was found, heard, funded and delivered. Losing a fair vote differs from being unable to raise the option. Both sides may save time while one still decides what the other can see.

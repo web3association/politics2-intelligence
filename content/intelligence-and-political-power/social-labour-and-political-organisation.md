@@ -12,4 +12,4 @@ A trusted organiser can bring neighbours together, hear a concern privately and 
 
 A [2024 study of assisted deliberation](https://pubmed.ncbi.nlm.nih.gov/39418380/) tested the production of common statements from views and criticism. A statement people like is one step towards collective action. Follow whether members accept costs, carry out promises and return after a dispute.
 
-Keep membership contact and the power to call meetings with the association, subject to members' privacy choices. Give minority groups a way to convene separately. Compare [the contribution of ongoing relationships](https://intelligence.economy2.org/four-types-of-labour/social-labour) with the number of messages sent.
+Keep membership contact and the power to call meetings with the association, subject to members' privacy choices. Give minority groups a way to convene separately. Compare the contribution of ongoing relationships with the number of messages sent.

@@ -22,4 +22,4 @@ Suppose the programme promises access to the garden where feasible within the pr
 
 Now change the rule. If the programme pays only for access to the street, the official may have applied it correctly. Give residents a way to propose a different rule and obtain a decision from the body that can change it. An appeal about one installation and a vote on the purpose of the programme address different questions.
 
-The [builder's account](https://intelligence.economy2.org/introduction/a-simple-worked-example) shows how much time the change could save. The [fixed budget comparison](../worked-examples-and-future-scenarios/who-controls-the-small-nations-service.md) adds independent local providers and asks what each offer can actually deliver.
+The [fixed budget comparison](../worked-examples-and-future-scenarios/who-controls-the-small-nations-service.md) adds independent local providers and asks what each offer can actually deliver.

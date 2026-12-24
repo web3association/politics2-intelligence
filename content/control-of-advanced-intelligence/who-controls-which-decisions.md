@@ -24,6 +24,6 @@ Suppose the reviewer orders a correction but the payment system accepts only the
 
 A contract may let the council decline the next update while the developer stops supporting the version it uses. Test whether the team can still operate, correct errors and transfer pending cases without the developer's agreement. Give a named official responsibility for continuity during a dispute. Splitting duties without naming that official can leave every organisation able to block a payment and nobody able to make it.
 
-Compare [legal ownership](https://intelligence.economy2.org/ownership-of-productive-systems/who-owns-productive-systems) with this chain. A public owner could still depend on an outside developer. A private operator could be required to accept binding independent decisions.
+Compare legal ownership with this chain. A public owner could still depend on an outside developer. A private operator could be required to accept binding independent decisions.
 
 Change one power at a time. A public agency may own the system, a private supplier may control updates and a local council may set the objective. Ask which of them can refuse a change, resume operations and answer a complaint about [a particular action](accountability-for-agents.md).

@@ -19,4 +19,4 @@ Preserve enough skilled people and records to perform each task, with paid time 
 
 Repeat each exercise while the most experienced person is absent and a neighbouring town needs help. If the same specialist is promised to both towns, reserve time or train a substitute before closing the old service.
 
-Maintaining every old process would be expensive. Prioritise skills that take longest to replace or whose absence would make an appeal or withdrawal impossible. [Professional training](https://intelligence.economy2.org/employment-pay-and-skills/learning-a-profession-alongside-ai) and [the withdrawal trial](../worked-examples-and-future-scenarios/what-happens-when-the-shared-provider-withdraws.md) give two ways to check retention.
+Maintaining every old process would be expensive. Prioritise skills that take longest to replace or whose absence would make an appeal or withdrawal impossible. Professional training and [the withdrawal trial](../worked-examples-and-future-scenarios/what-happens-when-the-shared-provider-withdraws.md) give two ways to check retention.

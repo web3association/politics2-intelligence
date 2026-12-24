@@ -16,6 +16,6 @@ The user cannot authorise harm to others or commit a public budget alone. A publ
 
 ## When the original instruction outlives its authors
 
-An [automated service](https://intelligence.economy2.org/economic-arrangements-in-an-automated-economy/cooperative-community-and-public-ownership) may still collect fees and pay for repairs after its founders and first users have gone. Its charter favours one design. Today's residents need wider entrances. A permanent instruction can tie up the surplus, while a simple majority could divert money promised for existing repairs.
+An automated service may still collect fees and pay for repairs after its founders and first users have gone. Its charter favours one design. Today's residents need wider entrances. A permanent instruction can tie up the surplus, while a simple majority could divert money promised for existing repairs.
 
 Protect the maintenance commitments first. Let current users propose a change, give affected households an independent hearing and put the remaining funds to a vote under the charter. Name who can decline a supplier update, change operator or transfer outstanding duties if the service closes.

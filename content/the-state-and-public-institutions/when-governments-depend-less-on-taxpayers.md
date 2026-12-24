@@ -4,7 +4,7 @@ description: "Whether income from publicly owned production could weaken citizen
 
 # When governments depend less on taxpayers
 
-In the [illustrative public budget](https://intelligence.economy2.org/prices-money-and-public-finances/a-public-budget-with-less-labour-income), a lasting £15 million gap could be covered by returns from public production. If those returns grow enough to replace most taxes, ministers may have less need to persuade households to fund a new programme. Residents would still bear the cost through other uses of the surplus forgone.
+Suppose falling wages leave a public budget £15 million short every year and returns from public production cover the gap. If those returns grow enough to replace most taxes, ministers may have less need to persuade households to fund a new programme. Residents would still bear the cost through other uses of the surplus forgone.
 
 ## Who still pays if collection is automatic?
 
@@ -30,7 +30,7 @@ Keep public income fixed and change who directs it.
 
 Suppose the administration that spends the proceeds also appoints the managers. Residents want to keep a local office open. Can they discover the cost, propose an alternative budget and oblige the administration to decide? Now let residents replace the managers and require a public vote on spending the returns. With those rights the fund may strengthen their bargaining position.
 
-Compare the share of revenue outside annual approval, decisions changed after challenges and what happens when voters replace the administration. Track [which receipts remain reliable](https://intelligence.economy2.org/prices-money-and-public-finances/public-revenue-when-work-changes) separately. Lower taxes alone tell us little about the influence residents retain.
+Compare the share of revenue outside annual approval, decisions changed after challenges and what happens when voters replace the administration. Track which receipts remain reliable separately. Lower taxes alone tell us little about the influence residents retain.
 
 ## What if nobody has to pay tax?
 

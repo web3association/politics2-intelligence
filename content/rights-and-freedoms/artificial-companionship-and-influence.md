@@ -12,4 +12,4 @@ The original offer added contact. The replacement removes a person who might not
 
 A provider controlling the relationship could introduce paid recommendations or alter which community events it mentions. Suppose the council subsidises the companion and asks it to recommend the governing party before an election. Keep campaign advocacy outside the service unless the resident separately requests it. Disclose commercial interests, sponsors and material changes. Let the resident keep personal records where appropriate, decline recommendations and arrange contact with someone independent.
 
-Compare loneliness, unwanted influence, actual access to help and the cost of ending the service. Ask again after a change of provider. [Social labour](https://intelligence.economy2.org/four-types-of-labour/social-labour) includes relationships whose value can be lost even when all the scheduled reminders still arrive.
+Compare loneliness, unwanted influence, actual access to help and the cost of ending the service. Ask again after a change of provider. Social labour includes relationships whose value can be lost even when all the scheduled reminders still arrive.

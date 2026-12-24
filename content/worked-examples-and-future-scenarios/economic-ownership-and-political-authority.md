@@ -4,7 +4,7 @@ description: "Four combinations of concentrated or distributed ownership with ce
 
 # Economic ownership and political authority
 
-A household can receive a share of a system's income and have no vote over its public uses. A council can have power to set priorities and still lack the means to obtain an alternative. Use [the same productive capacity and household needs](https://intelligence.economy2.org/worked-examples-and-future-scenarios/how-to-compare-the-scenarios) to vary these two dimensions separately.
+A household can receive a share of a system's income and have no vote over its public uses. A council can have power to set priorities and still lack the means to obtain an alternative. Keep productive capacity and household needs the same, and vary these two dimensions separately.
 
 | Ownership | Centralised authority | Decentralised authority |
 | --- | --- | --- |
@@ -31,4 +31,4 @@ Let affected users challenge admission rules, appoint independent assessors and 
 
 Keep each cell intact. Without an agreement, a second opinion abroad may need a fresh domestic assessment. With mutual recognition, the same opinion could be used directly. A shared rule that prescribes the only acceptable layout would instead narrow domestic choice. Consult small members before adopting it.
 
-Now interrupt the service or let residents lose trust. Record who can initiate, pay for and implement a replacement, and who can restore an individual entitlement. Compare these with [household purchasing power](https://intelligence.economy2.org/worked-examples-and-future-scenarios/abundance-with-widely-shared-gains). A better financial position can make a challenge affordable while leaving formal authority unchanged.
+Now interrupt the service or let residents lose trust. Record who can initiate, pay for and implement a replacement, and who can restore an individual entitlement. Compare these with household purchasing power. A better financial position can make a challenge affordable while leaving formal authority unchanged.

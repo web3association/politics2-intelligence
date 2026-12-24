@@ -14,4 +14,4 @@ If the ministry already publishes the missing journeys, funding another survey a
 
 Official analysts can withhold time and expertise. Cheaper tools weaken that bargaining position while increasing the influence of whoever controls records and access. Provide independent research budgets and publish assumptions in a form residents can use, with private records protected.
 
-Measure what objections changed, including proposals withdrawn before a vote. More reports alone could mean more work for the same advisers. [Checking expert work](https://intelligence.economy2.org/four-types-of-labour/intellectual-labour) remains costly when disagreement concerns the scope of the question.
+Measure what objections changed, including proposals withdrawn before a vote. More reports alone could mean more work for the same advisers. Checking expert work remains costly when disagreement concerns the scope of the question.

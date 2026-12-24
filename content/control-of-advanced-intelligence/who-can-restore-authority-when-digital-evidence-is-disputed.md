@@ -40,7 +40,7 @@ The same problem arises in an election. A vote of disputed account holders canno
 
 ## Who decides which balances count?
 
-Consider a network that gives people votes in proportion to the coins they hold. Two groups disagree about which accounts contain the coins after [a disputed series of payments](https://intelligence.economy2.org/organisations-and-markets/trust-fraud-and-verification). A vote using either list gives one side more power to choose the list. Asking a large trading venue which balances it will accept could let that venue settle the question for everyone who depends on it.
+Consider a network that gives people votes in proportion to the coins they hold. Two groups disagree about which accounts contain the coins after a disputed series of payments. A vote using either list gives one side more power to choose the list. Asking a large trading venue which balances it will accept could let that venue settle the question for everyone who depends on it.
 
 Before a dispute, agree who can temporarily recognise claims, which evidence they must publish, who hears objections and who can commit a common fund. Keep each claimant's financial history private. If the groups separate, check whether users can take their wages, savings and outstanding orders to the service they prefer. A choice between two services means little to someone whose employer and landlord accept different balances.
 

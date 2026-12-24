@@ -4,10 +4,9 @@ The authority to use intelligence depends on who sets the terms of a public deci
 
 ## Economy2
 
-* [Intelligence](https://intelligence.economy2.org/understanding-superintelligence/what-is-superintelligence) introduces the capabilities assumed here. The [dated comparison](https://intelligence.economy2.org/understanding-superintelligence/three-levels-of-capability) identifies demonstrated results and the [shared scenarios](https://intelligence.economy2.org/worked-examples-and-future-scenarios/how-to-compare-the-scenarios) hold production and income assumptions steady across political comparisons. The [planning example](https://intelligence.economy2.org/understanding-superintelligence/what-if-finding-a-solution-becomes-cheap) separates a useful improvement in calculation from a loss of confidence in the evidence needed to act.
 * [Contributionism](https://docs.contributionism.io/the-contributionist-framework/contribution-types-and-eligibility-for-rights) distinguishes the four types of labour and examines when contribution can justify governance rights within an organisation.
 * [Money](https://money.economy2.org) examines how to protect spending balances. A resident also needs [a usable way to pay](../concentration-of-power/why-power-might-become-harder-to-challenge.md) during a dispute. Permission to make one purchase leaves [other uses of the account](../control-of-advanced-intelligence/accountability-for-agents.md) for the resident to decide.
-* [Tax](https://tax.economy2.org) compares ways of funding government as wages fall. The [public budget](https://intelligence.economy2.org/prices-money-and-public-finances/a-public-budget-with-less-labour-income) shows how much a replacement needs to raise.
+* [Tax](https://tax.economy2.org) compares ways of funding government as wages fall.
 
 ## Politics2
 

@@ -12,6 +12,6 @@ Suppose a village wants to give extra weight to distance from services. The prov
 
 A standard product can also prevent a large customer demanding arbitrary exceptions and keep costs low for smaller customers. Compare the cost of justified local variation with the benefits of common rules. Publish material changes, the notice period and who can reject an update.
 
-The [economics of concentration](https://intelligence.economy2.org/ownership-of-productive-systems/concentration-and-independent-production) help explain why a single firm might grow. Its political influence depends on whether users can [carry out a different decision](who-can-replace-an-entrenched-provider.md) without its agreement.
+Large fixed costs help explain why a single firm might grow. Its political influence depends on whether users can [carry out a different decision](who-can-replace-an-entrenched-provider.md) without its agreement.
 
 Offer every resident an account at no charge. Then let one firm control the ranking of alternatives and access to the underlying records. The useful comparison is whether another organisation can independently reproduce the choice set and serve those who reject the default.

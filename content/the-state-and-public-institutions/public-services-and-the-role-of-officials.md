@@ -12,7 +12,7 @@ Publish which checks can proceed automatically and [when an official must author
 
 Officials can be inconsistent, partial or slow. Compare matched cases decided both ways, ask residents whether they could give relevant evidence and inspect the reasons for differences. An experienced official who simply confirms every recommendation may add delay without protecting anyone.
 
-Publish who represents the public interest in setting criteria and who handles individual cases. [Public accountability](../control-of-advanced-intelligence/oversight-and-accountability.md) requires a named body even where most applications never reach a desk. Review costs belong in [the service budget](https://intelligence.economy2.org/prices-money-and-public-finances/public-services-when-costs-fall).
+Publish who represents the public interest in setting criteria and who handles individual cases. [Public accountability](../control-of-advanced-intelligence/oversight-and-accountability.md) requires a named body even where most applications never reach a desk. Review costs belong in the service budget.
 
 ## Does a faster office help residents?
 

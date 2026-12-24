@@ -13,7 +13,7 @@ A government able to prepare its own forecasts may once have needed a university
 | Creative production | Studios needed to present alternatives | Editors or distributors deciding what reaches people |
 | Social outreach | Organisers conveying routine messages | People trusted to negotiate and keep promises |
 
-Suppose only analysis becomes cheap. A council still needs the cooperation of installers. If machinery then handles fitting, control may move to the people supplying parts or power. [The economic comparison](https://intelligence.economy2.org/four-types-of-labour/when-one-part-of-a-job-changes) follows these tasks within a job.
+Suppose only analysis becomes cheap. A council still needs the cooperation of installers. If machinery then handles fitting, control may move to the people supplying parts or power.
 
 ## Whose cooperation still matters?
 

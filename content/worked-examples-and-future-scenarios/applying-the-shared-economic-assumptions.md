@@ -4,7 +4,7 @@ description: "Compare who can change a public decision as production, ownership,
 
 # Applying the shared economic assumptions
 
-Use the [first four economic scenarios](https://intelligence.economy2.org/worked-examples-and-future-scenarios/how-to-compare-the-scenarios) with 100 households and the same standard for a completed adaptation. Vary the technology and distribution first. Then compare four providers within each row. Assume the public authority can spend £30,000 this month and the resident can ask for an independent review.
+Take 100 households and the same standard for a completed adaptation. In the first two cases below, only the building work changes. In gradual adoption, assistants help with estimates and layouts while people do the fitting. In constrained abundance, plans are almost free but installers are scarce. The last two cases assume machines do most of the work and vary who receives the returns: five households or all 100. Compare four providers within each row. Assume the public authority can spend £30,000 this month and the resident can ask for an independent review.
 
 | Economic case | Dominant company | National service | Independent local providers | International partnership |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Use the [first four economic scenarios](https://intelligence.economy2.org/worked
 | Concentrated gains | Owners can press for favourable terms | Access depends on public funding | Poor households may lack a paying alternative | Stronger buyers can negotiate together |
 | Shared gains | A dividend can leave the company in control of bids | Recipients still need an appeal | A rival can offer a free quote but may charge for a reassessment | Shared returns leave voting rules open |
 
-Can a household afford a challenge this month? In the [shared gains example](https://intelligence.economy2.org/worked-examples-and-future-scenarios/abundance-with-widely-shared-gains), equal shares leave £100 after essentials. A £500 public payment leaves a household without shares exactly enough for essentials. A £700 independent assessment would take seven months of the first household's spare income and the second has none to put aside. Either could obtain a free quote. An urgent paid review needs savings, credit or a place in the [public review budget](who-controls-the-small-nations-service.md).
+Can a household afford a challenge this month? Suppose each household earns £300 a month and essentials cost £800. Equal shares of the returns pay £600 each and leave £100 after essentials. A £500 public payment leaves a household without shares exactly enough for essentials. A £700 independent assessment would take seven months of the first household's spare income and the second has none to put aside. Either could obtain a free quote. An urgent paid review needs savings, credit or a place in the [public review budget](who-controls-the-small-nations-service.md).
 
 ## Repeat the comparison
 
@@ -27,7 +27,7 @@ The [four political futures](../p-versus-np/how-could-political-freedom-survive-
 
 Take [ten approved adaptations](who-controls-the-small-nations-service.md) at £2,860 each. The council has £30,000 including £1,400 reserved for challenges to the designs. A planner can fit any nine of the jobs into the week. A better schedule fits ten. All installers require confirmation of their payment details before starting. In two of the scenarios three installers dispute changes to those details.
 
-These are [the same four comparisons](https://intelligence.economy2.org/worked-examples-and-future-scenarios/how-to-compare-the-scenarios) for each provider above. Assume no separate route for confirming a change at first. The figures are illustrative.
+Repeat all four scenarios for each provider above. Assume no separate route for confirming a change at first. The figures are illustrative.
 
 | Scenario | What can the service complete by Friday? | Whose decision matters? |
 | --- | --- | --- |
@@ -46,10 +46,10 @@ If a third check can be arranged by Friday at the same £50 rate, confirming all
 
 ## Who can authorise the extra cost?
 
-Remove the separate budget and give three residents a claim to design reviews. At £700 a review, £50 for each of three payment checks and £2,860 per adaptation, the [ten jobs now require £30,850](https://intelligence.economy2.org/worked-examples-and-future-scenarios/how-to-compare-the-scenarios#can-the-town-afford-ten-homes-and-every-review). A supplier increase of £200 per job takes the total to £32,850. The official has authority to spend £30,000. Quicker scheduling cannot authorise the extra £2,850.
+Remove the separate budget and give three residents a claim to design reviews. At £700 a review, £50 for each of three payment checks and £2,860 per adaptation, the ten jobs now require £30,850. A supplier increase of £200 per job takes the total to £32,850. The official has authority to spend £30,000. Quicker scheduling cannot authorise the extra £2,850.
 
 If an existing contingency fund covers price rises and appeals, publish the draw on it and what protection remains for other residents. Otherwise return to the body that approved the budget. Ask it to name the spending to be displaced or where new money will come from. If action cannot wait, apply a priority rule agreed in advance and offer an urgent hearing. Choosing the three households that complained to bear the delay would penalise the use of a right. Keep valid claims outstanding and give each delayed resident a date for the next decision.
 
 Repeat with each provider. Can a resident challenge the company outside its own service? Can a district overturn a national refusal? Will a neighbouring office hear a newcomer whom nobody locally knows? Will an international partner recognise a local correction during a dispute between governments?
 
-Over a few days a staffed desk may suffice. Over a year a council might [share an office](https://intelligence.economy2.org/worked-examples-and-future-scenarios/how-to-compare-the-scenarios) with a neighbouring district. Find out which residents cannot make the journey, how long they wait for a visit and whether both parties will accept a decision made outside the district. Check whether the temporary office can still block a payment after its [mandate expires](../the-political-transition/protecting-political-freedom-through-the-transition.md). Count the days to a completed correction for people who need help most.
+Over a few days a staffed desk may suffice. Over a year a council might share an office with a neighbouring district. Find out which residents cannot make the journey, how long they wait for a visit and whether both parties will accept a decision made outside the district. Check whether the temporary office can still block a payment after its [mandate expires](../the-political-transition/protecting-political-freedom-through-the-transition.md). Count the days to a completed correction for people who need help most.

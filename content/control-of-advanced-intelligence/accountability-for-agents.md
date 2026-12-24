@@ -18,7 +18,7 @@ Suppose the assistant asks two shops for prices. A quotation commits nothing. If
 
 Every copy of the receipt may come from the service whose account Alice challenges. Let her [stop the next order independently](who-can-restore-authority-when-digital-evidence-is-disputed.md). Check what the shop received and when it committed to delivery. Hearing from someone who saw the goods arrive can establish delivery while leaving the time of acceptance open.
 
-Where losing £80 would leave Alice without food, arrange interim help and explain any repayment terms. The shop may also need its proceeds to pay staff. Protecting both while a reviewer decides [requires funds of its own](https://intelligence.economy2.org/organisations-and-markets/trust-fraud-and-verification). Agree who meets a loss the evidence cannot settle and give both parties a route to appeal.
+Where losing £80 would leave Alice without food, arrange interim help and explain any repayment terms. The shop may also need its proceeds to pay staff. Protecting both while a reviewer decides requires funds of its own. Agree who meets a loss the evidence cannot settle and give both parties a route to appeal.
 
 ## May the agent lend the balance while it waits?
 

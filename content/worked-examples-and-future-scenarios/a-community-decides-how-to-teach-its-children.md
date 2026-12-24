@@ -4,7 +4,7 @@ description: "How residents, teachers and pupils weigh cheaper tutoring, local l
 
 # A community decides how to teach its children
 
-A school has [£12,000 for 100 pupils](https://intelligence.economy2.org/worked-examples-and-future-scenarios/what-if-people-still-want-human-involvement). Under a mixed arrangement it can offer 50 places with a teacher. Eighty families want one. Who decides which pupils receive those places, and how can a family challenge that decision?
+A school has £12,000 for 100 pupils. Under a mixed arrangement it can offer 50 places with a teacher. Eighty families want one. Who decides which pupils receive those places, and how can a family challenge that decision?
 
 ## Whose choice is being made?
 

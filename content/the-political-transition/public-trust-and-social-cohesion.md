@@ -14,4 +14,4 @@ Now pay both groups promptly. If the second still struggles to organise, offer t
 
 Track trust in specific institutions, participation, voluntary work and whether people feel able to influence a decision. A decline in formal meetings could indicate disengagement, greater satisfaction or a move to another forum. Interview people who no longer attend.
 
-Preserve places and independent funding for association without requiring attendance as a condition of income. [Life with little paid employment](https://intelligence.economy2.org/human-contribution-and-purpose/life-with-little-paid-employment) explores the personal loss of routine. A public response should also examine whether residents still have a practical way to act together.
+Preserve places and independent funding for association without requiring attendance as a condition of income. Someone without paid work may miss its routine and company. A public response should also examine whether residents still have a practical way to act together.
