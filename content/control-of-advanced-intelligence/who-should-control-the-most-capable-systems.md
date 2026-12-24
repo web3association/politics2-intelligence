@@ -4,6 +4,8 @@ description: "How private, public, cooperative and international control compare
 
 # Who should control the most capable systems?
 
+No single arrangement suits every system. Where the effects reach beyond a system's users, it needs shared public scrutiny. One operator can be enough if outsiders can compel it to correct mistakes and a successor can take over.
+
 A single national system can draw on substantial expertise and give every region access. It can also make a disputed national choice difficult to escape. Dividing control can protect independence at the cost of duplication and disagreements about responsibility.
 
 | Arrangement | Strongest case | Who can intervene? |

@@ -4,6 +4,8 @@ description: "How the choice of people consulted, time horizon and measure of su
 
 # Whose interests count?
 
+Everyone the decision affects, including people who are easy to miss: those who lose land, future users and those the current service never reached. How much weight each receives is a political choice, and a small change in it can reverse a recommendation.
+
 Use the [same £6 million choice](disagreement-between-equally-informed-people.md). The express link saves 40,000 more passenger hours each year. Local routes connect 300 more households. A survey of existing passengers systematically misses people who cannot currently make the trip.
 
 ## How the recommendation changes

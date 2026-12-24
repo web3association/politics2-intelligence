@@ -4,6 +4,8 @@ description: "What happens when a user's instructions conflict with the prioriti
 
 # Whose objectives should a system follow?
 
+A personal assistant should follow its user's stated aim within disclosed limits. A public system should follow the purpose the community has authorised. Neither should serve its supplier's interests without saying so.
+
 A resident asks an assistant for the cheapest adaptation that allows independent access to the garden. The builder wants a design using stocked parts. The supplier receives a fee for recommending a partner. The council will fund necessary access within a limit. An answer called "best" could serve any of them.
 
 ## Make the conflict visible

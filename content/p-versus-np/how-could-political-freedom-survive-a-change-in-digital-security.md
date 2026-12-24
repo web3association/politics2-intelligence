@@ -4,6 +4,8 @@ description: "Compare four political futures by who can organise, obtain essenti
 
 # Could political freedom survive a loss of digital security?
 
+It could, if no single institution controls supplies, recognises people's claims and decides who can challenge it. The danger is greatest where all three powers meet.
+
 Can a person who opposes the government still obtain food, organise a campaign, vote privately and help replace the authority that recognises voters? These are separate tests. A household might be materially secure and still have no effective way to challenge its provider.
 
 A practical breakthrough associated with [P = NP](how-would-a-mathematical-breakthrough-change-political-power.md) could give both officials and citizens powerful new ways to evaluate proposals. It could also undermine confidence in some of the evidence needed to act on those proposals. Compare the same country under four conditions. None requires a prediction about when the mathematical question will be answered.

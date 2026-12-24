@@ -4,6 +4,8 @@ description: "Compare public, commercial and community control of recovery when 
 
 # Who restores digital trust?
 
+Several bodies should share the work, and none should decide a case about itself. A local office can provide urgent help. Decisions about ownership, membership and votes belong to courts or to elected or member bodies.
+
 A country commissions a company to restore payments. The company recognises bank customers, validates the credentials officials use, supplies the software to run the service and decides which competing providers may reconnect. The government retains the legal power to dismiss it. The company must first recognise the dismissal.
 
 Suppose a practical consequence of [P = NP](how-would-a-mathematical-breakthrough-change-political-power.md) has put several ordinary ways of establishing authority in doubt together. An institution that can restore them might acquire wider powers than anyone intended. A single decision about whose evidence counts can change ownership, eligibility to vote and the ability to challenge that decision.

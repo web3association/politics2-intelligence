@@ -4,6 +4,8 @@ description: "Why P = NP could change how governments, residents and firms exerc
 
 # What would P = NP mean for political power?
 
+P = NP would mean that a computer could efficiently answer every yes-or-no question whose yes answers it can efficiently check. If the methods were practical, good plans could become cheap for governments and citizens alike, and some digital evidence could become unreliable. Power would then shift towards whoever controls the data, the equipment and the accepted proof of authority. In practice it might also change very little.
+
 Residents ask an elected council to keep a rural bus running after the last shift. A group of volunteers now has enough computing power to produce a timetable that meets every limit on cost, driving time and vehicle availability. The council can still refuse to consider it. The contractor might be the only body authorised to change a route.
 
 Now suppose the council agrees but two rival instructions reach the depot. The operator cannot establish which one came from the council. Who decides which bus actually leaves?

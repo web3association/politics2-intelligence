@@ -4,6 +4,8 @@ description: "The arguments for human authority, limited delegation and allowing
 
 # Who should have the final say?
 
+The people affected should, through a process they can change. They can delegate routine choices and take advice on any question. Authority over goals, rights and the terms of delegation should stay with them.
+
 People affected by collective decisions have a claim to shape the terms on which they live together. That is a political judgement. Its force becomes clearest when people disagree about what counts as a benefit and cannot leave without losing their home or community.
 
 ## Three possible settlements

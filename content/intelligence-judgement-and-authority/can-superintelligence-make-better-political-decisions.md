@@ -4,6 +4,8 @@ description: "How a choice can look different when judged by accuracy, fairness,
 
 # Can superintelligence make better political decisions?
 
+It could, where the aim is clear and people can check the results and reverse a mistake. Better forecasts cannot settle what the aim should be.
+
 A system predicting journeys more accurately than every human adviser could prevent a costly public mistake. Its proposed express link might still fare poorly under a test of minimum access. Begin by stating which claim of superiority is being made.
 
 | Test | What would establish improvement? |

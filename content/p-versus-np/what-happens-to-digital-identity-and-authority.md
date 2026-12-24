@@ -4,6 +4,8 @@ description: "Which rights should survive a failed credential and how to preserv
 
 # When digital identity can no longer be trusted
 
+Losing a credential should not mean losing the right it helps to prove. People would need another way to establish the particular fact each decision depends on, and someone with authority to act before the deadline.
+
 A resident abroad needs to renew a passport, receive a pension and withdraw an agent's permission to handle a sale. Her usual credential has been suspended. The pension office recognises her, the registry will accept only the credential and the consulate has a three-month queue.
 
 A practical consequence of [P = NP](how-would-a-mathematical-breakthrough-change-political-power.md) could be widespread doubt about a way of establishing identity. Assume for this comparison that the problem lasts a year and reaches the normal recovery service too. What could the resident still control?

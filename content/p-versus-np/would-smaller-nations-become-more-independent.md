@@ -4,6 +4,8 @@ description: "How cheap expertise and dependence on foreign systems could pull a
 
 # Would smaller nations become more independent?
 
+They could find it easier to make their own plans and harder to have their decisions recognised abroad. Cheaper analysis removes some advantages of size. The cost of keeping trusted channels open can weigh more heavily on a small population.
+
 A small nation can now prepare competing tax plans, translate draft laws into all its languages and design a reliable electricity service using a team it can afford. A foreign supplier still decides whether its public officials can log in, issue instructions and pay for imported equipment. Which decisions has the nation gained the freedom to make?
 
 If [P = NP](how-would-a-mathematical-breakthrough-change-political-power.md) produced widely affordable methods, some of the advantages of scale in analysis and administration could fall. If confidence in digital evidence also deteriorated, the cost of maintaining independent channels for trade, identity and diplomacy could rise. The two changes would affect small and large countries differently.

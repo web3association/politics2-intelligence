@@ -4,6 +4,8 @@ description: "Test whether people can stop an agent, limit a chain of commitment
 
 # Can people retain control over autonomous superintelligence?
 
+They can if a stop takes effect before the harm grows beyond what they are willing to risk. That depends on speed and on limits to total commitments as well as on legal authority. Where neither can be assured, a system should advise rather than act.
+
 A public purchasing agent can compare every acceptable offer, organise transport and arrange deliveries in seconds. An assembly instructs it to stop buying from a contractor after a dispute. The order reaches the agent after it has already committed the next month's budget.
 
 A practical advance following [P = NP](how-would-a-mathematical-breakthrough-change-political-power.md) could shorten the time between proposal and commitment. A loss of trust in digital instructions could simultaneously lengthen the time needed to withdraw permission. The two changes can remove effective human control even if the assembly's legal powers stay exactly the same.

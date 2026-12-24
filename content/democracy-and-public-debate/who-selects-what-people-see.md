@@ -4,6 +4,8 @@ description: "How a system's choices about sources, relevance and emphasis shape
 
 # Who selects what people see?
 
+Usually the service that ranks and summarises the information, and its influence can last after someone changes the settings. People should be able to see why something was included, change the selection and find the strongest alternative.
+
 Two assistants summarise the same transport file. One puts total journey savings first and gives three paragraphs to commuters. The other begins with disconnected villages and describes the gardens at risk. Both use accurate figures. Neither reader encounters the same choice in the same order.
 
 ## What did selection change?

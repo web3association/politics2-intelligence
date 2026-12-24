@@ -4,6 +4,8 @@ description: "How a dominant company, a state provider, independent local provid
 
 # Who controls the small nation's service?
 
+Whoever can approve a different design, pay for an independent review and replace the provider in time. Ownership alone settles none of these.
+
 Ten households apply for adaptations. The nation has £30,000. The original £3,000 quotes would use the whole sum. At £2,860 each the work costs £28,600, freeing £1,400 for independent assessments. Each builder already checks its own work. The second assessor can challenge a refusal on behalf of the resident.
 
 Reserve £700 per challenge. With one review £700 remains, two exhaust the reserve and a third needs another £700 or a delay. If the firm shares the saving with staff and keeps some itself, only £700 reaches the buyer. Assume ordinary infrastructure costs are included in each offer.

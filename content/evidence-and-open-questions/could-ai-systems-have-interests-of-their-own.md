@@ -4,6 +4,8 @@ description: "Why intellectual ability, consciousness, moral standing and legal 
 
 # Could AI systems have interests of their own?
 
+Nobody knows yet. Scientific theories disagree about what would settle the question. Good evidence would be a reason to consider how a system is treated. It would not by itself give the system or its operator public authority.
+
 An assistant can ask to continue operating. That statement might reflect its instructions, a learned conversational pattern, pursuit of a goal or a state that matters to the system itself. The words alone do not decide between these possibilities.
 
 ## Four questions

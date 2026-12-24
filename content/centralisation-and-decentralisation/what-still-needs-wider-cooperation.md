@@ -4,6 +4,8 @@ description: "How communities could manage shared infrastructure, costs that cro
 
 # What still needs wider cooperation?
 
+Decisions need wider cooperation when they affect people beyond the community that makes them, when leaving someone out would deny them basic access or when a network needs one set of rules. Most other choices can stay local.
+
 A town can set its bus timetable. A connection missed at the boundary leaves passengers stranded in both towns. Each town has an interest in the other's decisions even if both can now afford excellent advice.
 
 ## A limited shared agreement

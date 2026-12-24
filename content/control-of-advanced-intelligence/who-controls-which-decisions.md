@@ -4,6 +4,8 @@ description: "How to trace authority over development, access, objectives, opera
 
 # Who controls which decisions?
 
+Several organisations usually control different parts of one service, whatever the contract says. The one with the most power is the one whose refusal nobody else can get round.
+
 The council [commissions an assessment service](https://governance.politics2.org/superintelligence-and-public-decisions/who-controls-public-ai-systems) for home adaptations. Its contract says the council controls the service. Follow a request to fund a garden entrance through the organisations that can actually make it happen.
 
 | Power | Holder in this example | Test of control |

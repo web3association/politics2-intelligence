@@ -4,6 +4,8 @@ description: "The case for universal access and what meaningful participation re
 
 # Should everyone have access to advanced intelligence?
 
+Everyone should be able to get independent help to understand a public decision, compare alternatives and object. That need not mean unrestricted access to every system.
+
 A right to examine a transport plan has limited value if only wealthy groups can afford to analyse the evidence before the consultation closes. A common minimum of analytical help could reduce that gap.
 
 ## What should everyone be able to do?

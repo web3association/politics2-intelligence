@@ -4,6 +4,8 @@ description: "What ownership, expertise, infrastructure and authority would be n
 
 # Who can replace an entrenched provider?
 
+A community can replace a provider only if an independent alternative can take over its records and decisions, in time and at a price the community can pay. Several brands offer little choice if they all depend on the same supplier.
+
 A country has three bids for its assessment service. In one market each bidder has its own staff, model access and capacity. In another all three resell a service whose owner sets the same restrictions. The second market might still compete on support and price. It offers little protection if the underlying service refuses a class of cases.
 
 ## Price a genuine replacement

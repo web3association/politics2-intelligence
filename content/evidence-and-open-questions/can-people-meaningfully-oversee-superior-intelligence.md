@@ -4,6 +4,8 @@ description: "How someone could recognise poor advice when they cannot reproduce
 
 # Can people meaningfully oversee superior intelligence?
 
+Often, but not always. People can oversee a system they cannot fully follow if they can check its results, get an independent view and stop it in time. Where they cannot, its role should be limited to advice or to actions that can be reversed.
+
 A council cannot repeat every calculation in a regional forecast. It can still ask whether the right journeys were counted, commission a rival estimate and compare predicted use with later observations. Oversight can be meaningful without reproducing every step.
 
 ## Does adding a person improve the decision?

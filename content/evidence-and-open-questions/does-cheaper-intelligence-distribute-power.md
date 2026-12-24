@@ -4,6 +4,8 @@ description: "What would distinguish genuine local discretion from local deliver
 
 # Does cheaper intelligence distribute power?
 
+Not by itself. It distributes power when communities can use it to make and carry out decisions that someone else would have blocked.
+
 A town halves its cost per assessment. It now handles twice as many applications at the same total cost. Those figures could describe a transfer of authority or a more efficient branch of a national office.
 
 ## A comparison across towns

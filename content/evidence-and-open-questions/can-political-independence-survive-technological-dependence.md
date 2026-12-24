@@ -4,7 +4,7 @@ description: "What would show that a community can refuse terms, maintain servic
 
 # Can political independence survive technological dependence?
 
-A nation imports much of what it uses. Independence in a particular decision means it can decline unwelcome terms and still carry out a legitimate alternative within tolerable cost and delay. Owning every input is an expensive and sometimes unhelpful test.
+Yes, if a nation can decline unwelcome terms and still carry out a legitimate alternative within tolerable cost and delay. That is what independence means in a particular decision. A nation imports much of what it uses, and owning every input is an expensive and sometimes unhelpful test.
 
 ## Evidence from a real refusal
 

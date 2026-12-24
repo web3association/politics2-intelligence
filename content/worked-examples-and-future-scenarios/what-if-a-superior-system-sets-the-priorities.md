@@ -4,6 +4,8 @@ description: "A contested budget decision under machine advice, delegated admini
 
 # What if a superior system sets the priorities?
 
+The result would follow from the goals it uses, however good its forecasts are. In this example the same facts lead to different projects depending on who sets the priority.
+
 Return to [the £6 million transport choice](../intelligence-judgement-and-authority/disagreement-between-equally-informed-people.md). Grant the system perfect knowledge of the stated consequences. The express link saves 100,000 hours annually and connects 100 households. Local routes save 60,000 hours and connect 400. Only the express link costs 30 households part of their gardens.
 
 ## Same forecast, different authority

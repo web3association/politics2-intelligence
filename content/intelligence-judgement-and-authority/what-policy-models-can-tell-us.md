@@ -4,6 +4,8 @@ description: "How to tell a prediction, a causal estimate, a scenario under assu
 
 # What can a policy model tell a community?
 
+A model can estimate what a policy would change and for whom, provided its comparison is sound. It cannot decide which of those changes matters most.
+
 A model can help a community work out which choices matter. Start by asking what would happen without the proposal. A prediction about the future and an estimate of the difference a policy makes can point in opposite directions.
 
 ## A service that grows more slowly

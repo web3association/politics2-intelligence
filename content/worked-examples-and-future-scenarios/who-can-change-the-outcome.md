@@ -4,6 +4,8 @@ description: "How residents, workers, minority groups and local officials fare w
 
 # Who can change the outcome?
 
+Rarely one person alone. A different result needs evidence, a rule that allows it, someone able to approve it and someone willing to do the work in time.
+
 The garden design is rejected because the system counts access to the street as sufficient. The resident has the original estimate and a builder willing to do either job. Hold price and technical quality constant. Give one participant at a time an additional power.
 
 | Participant | What changes | What still prevents a different result? |

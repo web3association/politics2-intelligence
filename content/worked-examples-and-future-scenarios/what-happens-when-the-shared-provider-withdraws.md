@@ -4,6 +4,8 @@ description: "Which decisions can still be made locally, who can provide a secon
 
 # What happens when the shared provider withdraws?
 
+Work that already has approval can continue. New cases stop unless another team has the records, the staff and the recognised authority to decide them.
+
 Of [ten scheduled homes](who-controls-the-small-nations-service.md), six have final approvals. Four require assessments. Three contractors use the same underlying provider. Suppose the provider first raises its price by £200 a job, to £3,060. If the council protects its £1,400 review budget, it can afford nine homes and one resident waits. Who can renegotiate or find the extra funds, and how can that resident challenge the choice?
 
 ## A fortnight without assessments

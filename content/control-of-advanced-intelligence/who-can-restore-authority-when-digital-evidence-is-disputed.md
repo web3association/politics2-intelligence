@@ -4,6 +4,8 @@ description: "Who can stop an action, recognise a claim and return control when 
 
 # Who can restore authority when digital evidence is disputed?
 
+An office independent of the disputed system should be able to stop new commitments quickly, for a limited time and subject to review. The body being challenged should never be the only one able to restore access.
+
 Alice asks the shop to stop her agent buying anything else. The shop sends her to the service that recorded [the disputed £80 order](accountability-for-agents.md). The service asks her to prove her identity in exactly the way she has just challenged.
 
 A person who can grant permission in seconds but cannot withdraw it before the next purchase has lost control of the decision. A community can lose control in much the same way if it needs a contractor's approval to dismiss that contractor.
